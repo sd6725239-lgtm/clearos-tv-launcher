@@ -1,0 +1,29 @@
+{
+  "columns": 4,
+  "rows_below_dock": 1,
+  "background_color": "#07140E",
+  "wallpaper": true,
+  "wallpaper_rotation_minutes": 5,
+  "wallpaper_order": "shuffle",
+  "wallpaper_dim": 16,
+  "dock_glass": true,
+  "dock_opacity": 64,
+  "ambient_glow": true,
+  "app_glow": true,
+  "glass_style": "glass",
+  "header_white": true,
+  "show_greeting": true,
+  "clock_format": "12",
+  "home_idle_clock_minutes": 5,
+  "clock_wallpaper": true,
+  "clock_wallpaper_dim": 45,
+  "app_library": true,
+  "library_button": true,
+  "home_long_press_home": true,
+  "dock_apps": [
+    "com.netflix.ninja",
+    "com.google.android.youtube.tv",
+    "com.amazon.amazonvideo.livingroom",
+    "in.startv.hotstar"
+  ]
+}

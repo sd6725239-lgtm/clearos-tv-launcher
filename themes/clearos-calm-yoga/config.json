@@ -1,0 +1,35 @@
+{
+  "columns": 4,
+  "rows_below_dock": 1,
+  "background_color": "#081216",
+  "wallpaper": true,
+  "wallpaper_rotation_minutes": 5,
+  "wallpaper_order": "shuffle",
+  "wallpaper_dim": 18,
+  "dock_glass": true,
+  "dock_opacity": 65,
+  "ambient_glow": true,
+  "app_glow": true,
+  "glass_style": "glass",
+  "header_white": true,
+  "show_greeting": true,
+  "clock_format": "12",
+  "home_idle_clock_minutes": 5,
+  "clock_wallpaper": true,
+  "clock_wallpaper_dim": 45,
+  "app_library": true,
+  "library_button": true,
+  "home_long_press_home": true,
+  "consume_volume_keys": true,
+  "app_keys": [
+    "hold:KEYCODE_HOME:com.gathin.tvhome/.QuickSettingsActivity",
+    "KEYCODE_ALL_APPS:mute",
+    "KEYCODE_BUTTON_3:com.google.android.youtube.tv"
+  ],
+  "dock_apps": [
+    "com.netflix.ninja",
+    "com.google.android.youtube.tv",
+    "com.amazon.amazonvideo.livingroom",
+    "in.startv.hotstar"
+  ]
+}
