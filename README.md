@@ -21,6 +21,19 @@
   <img src="./assets/preview.jpg" alt="ClearOS TV Interface Preview" width="840" />
 </p>
 
+## Screenshots
+| All Apps | Quick Settings | Movie Info |
+|---|---|---|
+| <img src="./assets/all-apps.jpg" width="260" /> | <img src="./assets/quick-settings.jpg" width="260" /> | <img src="./assets/movie-info.jpg" width="260" /> |
+
+## Build from source
+```bash
+cd launcher
+./gradlew assembleDebug
+```
+Output APK: `launcher/app/build/outputs/apk/debug/app-debug.apk`.  
+Before building, replace `YOUR_TRAKT_CLIENT_ID` and `YOUR_TMDB_API_KEY` in `TraktHelper.java`, and optionally set your `latitude`/`longitude` in `launcher/app/src/main/res/values/config.xml` for sunrise/sunset moods and weather.
+
 ## What it does
 - **Clean 4-column dock + edge-to-edge All Apps** — No sponsored rows, no recommendations from the stock launcher.
 - **Mood-based wallpaper rotation** — Shuffle rotation across four slots: `morning`, `afternoon`, `evening`, and `night`, driven by local sunrise and sunset times.
