@@ -1,6 +1,25 @@
-# ClearOS
+<p align="center">
+  <img src="./assets/banner.jpg" alt="ClearOS Banner" width="760" />
+</p>
 
-A lightweight, ad-free custom home screen built for **every Google TV and Android TV** (Android 8.0+, tested on **Xiaomi X Series 2024 · Google TV 14**). Built on top of [`Gathin23/cleanyourtv`](https://github.com/Gathin23/cleanyourtv) and tuned for a calm, uncluttered Apple TV-style layout.
+<h1 align="center">ClearOS</h1>
+
+<p align="center">
+  A lightweight, ad-free custom home screen built for <strong>every Google TV and Android TV</strong> (Android 8.0+, tested on <strong>Xiaomi X Series 2024 · Google TV 14</strong>).<br/>
+  Built on top of <a href="https://github.com/Gathin23/cleanyourtv">Gathin23/cleanyourtv</a> and tuned for a calm, uncluttered Apple TV-style layout.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Platform-Google%20TV%20%7C%20Android%20TV-0ea5e9?style=flat-square" alt="Platform" />
+  <img src="https://img.shields.io/badge/SDK-26%E2%80%9334-10b981?style=flat-square" alt="SDK" />
+  <img src="https://img.shields.io/badge/Release-v7.7.1.3-6366f1?style=flat-square" alt="Release" />
+  <img src="https://img.shields.io/badge/License-MIT-f59e0b?style=flat-square" alt="License" />
+</p>
+
+## Preview
+<p align="center">
+  <img src="./assets/preview.jpg" alt="ClearOS TV Interface Preview" width="840" />
+</p>
 
 ## What it does
 - **Clean 4-column dock + edge-to-edge All Apps** — No sponsored rows, no recommendations from the stock launcher.
