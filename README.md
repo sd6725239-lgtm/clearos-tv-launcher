@@ -1,6 +1,6 @@
 # ClearOS
 
-A lightweight, ad-free custom home screen for **Xiaomi X Series 2024** running **Google TV 14** (Android 14, SDK 34). Built on top of [`Gathin23/cleanyourtv`](https://github.com/Gathin23/cleanyourtv) and tuned for a calm, uncluttered Apple TV-style layout.
+A lightweight, ad-free custom home screen built for **every Google TV and Android TV** (Android 8.0+, tested on **Xiaomi X Series 2024 · Google TV 14**). Built on top of [`Gathin23/cleanyourtv`](https://github.com/Gathin23/cleanyourtv) and tuned for a calm, uncluttered Apple TV-style layout.
 
 ## What it does
 - **Clean 4-column dock + edge-to-edge All Apps** — No sponsored rows, no recommendations from the stock launcher.
