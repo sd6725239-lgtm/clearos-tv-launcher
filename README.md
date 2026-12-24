@@ -98,6 +98,3 @@ adb shell settings put secure enabled_accessibility_services com.gathin.tvhome/.
 adb shell settings put secure accessibility_enabled 1
 adb shell am start -n com.gathin.tvhome/.MainActivity
 ```
-
-## Privacy
-No personal API keys, local IP addresses, MAC addresses, or geographic coordinates are stored in this repository.
