@@ -17,9 +17,9 @@ import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 
 /**
- * Lightweight live weather + Indian CPCB AQI helper (Open-Meteo, no API key).
- * Reads latitude/longitude from config.json (defaults to Danapur, Bihar: 0.0, 0.0),
- * computes Indian CPCB AQI from real pm2_5 & pm10 concentrations, and caches for 15 minutes.
+ * Lightweight live weather and Indian CPCB AQI helper using Open-Meteo (no API key required).
+ * Reads latitude and longitude from config.xml resources (defaults to 0.0, 0.0 when unset),
+ * computes Indian CPCB AQI from pm2_5 and pm10 concentrations, and caches results for 15 minutes.
  */
 final class WeatherHelper {
     private static final String PREFS = "tvhome_weather";
